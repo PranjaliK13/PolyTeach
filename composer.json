@@ -1,0 +1,11 @@
+{
+    "name": "katol/poly-teach_project",
+    "require": {
+        "google/apiclient": "2.15"
+    },
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}
